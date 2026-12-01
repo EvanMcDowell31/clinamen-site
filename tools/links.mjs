@@ -47,6 +47,7 @@ export const parts = [
   { part: "how", to: "/#how", title: "Three steps, one person accountable", text: "AI agents do the first pass. The founder checks every result before you see it." },
   { part: "refer", to: "/#terms", title: "Refer a business", text: "The business you refer gets 10% off its first job. You get 10% of everything it pays us in its first year." },
   { part: "book", to: booking, title: "Book a free Quick Check", text: "Thirty minutes, no obligation, and a written answer within one business day." },
+  { part: "irie", to: "/products/irie/", title: "Irie: every AI coding agent, side by side", text: "Free and open source: run coding agents from any supplier, on any model, side by side in one calm view. For Mac and Linux." },
 ];
 
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
