@@ -2,7 +2,7 @@
 // cached headless shell, which lays out phone widths faithfully. No window is shown.
 // shoot.mjs and a11y.mjs share it. HEADLESS_SHELL=/path overrides the browser.
 import { spawn } from "node:child_process";
-import { mkdtempSync, readdirSync, rmSync } from "node:fs";
+import { existsSync, mkdtempSync, readdirSync, rmSync } from "node:fs";
 import { homedir, tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -24,7 +24,13 @@ function findShell() {
   const cache = join(homedir(), "Library/Caches/ms-playwright");
   const dir = readdirSync(cache).filter((n) => n.startsWith("chromium_headless_shell-")).sort().pop();
   if (!dir) throw new Error("no headless shell in " + cache + "; run: npx playwright install chromium-headless-shell");
-  return join(cache, dir, "chrome-mac", "headless_shell");
+  // Playwright has kept the shell in two places: chrome-mac/headless_shell, and from build 1255 a
+  // folder named for the machine, such as chrome-headless-shell-mac-arm64/chrome-headless-shell.
+  const places = [join("chrome-mac", "headless_shell"),
+    ...readdirSync(join(cache, dir)).filter((n) => n.startsWith("chrome-headless-shell-")).map((n) => join(n, "chrome-headless-shell"))];
+  const found = places.map((p) => join(cache, dir, p)).find((p) => existsSync(p));
+  if (!found) throw new Error("no headless shell in " + join(cache, dir) + "; set HEADLESS_SHELL=/path to one");
+  return found;
 }
 
 // Starts the browser. open(url, view) loads url in a new tab at the view's size,

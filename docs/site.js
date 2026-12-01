@@ -1,7 +1,8 @@
 // Screenshot modes (?still stops the motion, ?og draws the share card, ?icon the app icon,
 // ?theme=light or dark), the hero's pause button, the light and dark switch in the header,
-// the small calculator in "The math on one chore", and, at the end, tools for AI agents in
-// the browser (WebMCP). The page works without any of it.
+// the small calculator in "The math on one chore", where a visitor came from, for the booking
+// link, and, at the end, tools for AI agents in the browser (WebMCP). The page works without
+// any of it.
 (() => {
   const q = new URLSearchParams(location.search);
   const root = document.documentElement;
@@ -102,6 +103,55 @@
   };
   sync();
   new MutationObserver(sync).observe(root, { attributes: true, attributeFilter: ["data-theme"] });
+})();
+
+// Where a visitor came from. A link from a post, a text or the printed sheet (tools/links.mjs
+// writes them) lands here with utm_source, utm_medium and utm_campaign. They are kept while the
+// tab stays open, added to the booking link as it is followed, so Calendly shows which post a
+// booking came from, and sent with the count of each use of a booking or email link (a
+// GoatCounter event). No cookie is set, and nothing is kept once the tab closes. The links in
+// the page stay as written until one is used, so what agents read matches the page.
+(() => {
+  if (window.cameFrom) return;
+  const clean = (v) => String(v || "").toLowerCase().replace(/[^a-z0-9._-]/g, "").slice(0, 48);
+  const q = new URLSearchParams(location.search);
+  let from = null;
+  try { from = JSON.parse(sessionStorage.getItem("from")); } catch { /* private mode, or nothing kept */ }
+  if (clean(q.get("utm_source"))) {
+    from = { source: clean(q.get("utm_source")), medium: clean(q.get("utm_medium")) || "link", campaign: clean(q.get("utm_campaign")) || "none" };
+  } else if (!from || !from.source) {
+    let host = "";
+    try { host = new URL(document.referrer).hostname.replace(/^www\./, ""); } catch { /* no referrer */ }
+    from = host && host !== location.hostname.replace(/^www\./, "")
+      ? { source: clean(host), medium: "referral", campaign: "none" }
+      : { source: "site", medium: "direct", campaign: "none" };
+  }
+  try { sessionStorage.setItem("from", JSON.stringify(from)); } catch { /* private mode */ }
+  window.cameFrom = from;
+
+  const link = (e) => (e.target instanceof Element ? e.target.closest('a[href^="https://calendly.com/"], a[href^="mailto:"]') : null);
+  const tag = (a) => {
+    if (!a || a.protocol === "mailto:") return;
+    const u = new URL(a.href);
+    u.searchParams.set("utm_source", from.source);
+    u.searchParams.set("utm_medium", from.medium);
+    u.searchParams.set("utm_campaign", from.campaign);
+    a.href = u.href;
+  };
+  // Before the link is followed, however it is: a tap, a long press, a middle click or the keyboard.
+  for (const type of ["pointerdown", "keydown", "contextmenu"]) document.addEventListener(type, (e) => tag(link(e)), true);
+  const used = (e) => {
+    const a = link(e);
+    if (!a || (e.type === "auxclick" && e.button !== 1)) return;
+    tag(a);
+    const mail = a.protocol === "mailto:";
+    const part = a.closest("section");
+    const place = a.closest("header") ? "header" : a.closest("footer") ? "footer" : (part && (part.id || (part.classList.contains("hero") && "hero"))) || "page";
+    const gc = window.goatcounter;
+    if (gc && typeof gc.count === "function") gc.count({ path: (mail ? "email/" : "book/") + place, title: mail ? "Email link" : "Book button", referrer: from.source, event: true });
+  };
+  document.addEventListener("click", used, true);
+  document.addEventListener("auxclick", used, true);
 })();
 
 // Tools for AI agents in the browser (WebMCP, in Chrome's origin trial; nothing happens anywhere else).
