@@ -40,6 +40,9 @@ const shots = [
   { out: "review/whatdo-phone.png", ...phone, q: "?still#whatdo" },
   { out: "review/software-desktop.png", w: 1440, h: 900, q: "?still#software" },
   { out: "review/software-phone.png", ...phone, q: "?still#software" },
+  { out: "review/fix-desktop.png", w: 1440, h: 900, q: "?still#automations" },
+  { out: "review/fix-phone.png", ...phone, q: "?still#automations" },
+  { out: "review/fix-phone-dark.png", ...phone, q: "?still#automations", dark: true },
   { out: "review/math-desktop.png", w: 1440, h: 900, q: "?still#math" },
   { out: "review/math-phone.png", ...phone, q: "?still#math" },
   { out: "review/pricing-phone.png", ...phone, q: "?still#pricing" },
@@ -58,10 +61,7 @@ const shots = [
   { out: "review/full-phone-dark.png", ...phone, q: "?still", full: true, dark: true },
   { out: "review/sites-desktop.png", w: 1440, h: 900, q: "?still#sites" },
   { out: "review/sites-phone.png", ...phone, q: "?still#sites" },
-  { out: "review/products-desktop.png", w: 1440, h: 900, q: "?still#products" },
-  { out: "review/products-phone.png", ...phone, q: "?still#products" },
-  { out: "review/products-phone-dark.png", ...phone, q: "?still#products", dark: true },
-  // Each product page (docs/products/<name>/), named as in cdp.mjs.
+  // The Lab and each product page (docs/products/), named as in cdp.mjs.
   ...pages.filter((p) => p.name !== "home").flatMap(({ name }) => [
     { out: `review/${name}-desktop.png`, page: name, w: 1440, h: 900, q: "?still" },
     { out: `review/${name}-phone.png`, page: name, ...phone, q: "?still" },

@@ -2,7 +2,7 @@
 
 > Fixed-price AI automations, websites and software for owner-run small businesses across the US, from $195 with money back. Start with a free Quick Check.
 
-Automations, websites and software for owner-run businesses across the United States. A fixed price, a written scope, money back, and work that is live within days. AI agents do the first pass. The founder checks every result before you see it.
+Name the chore that eats your week. AI does the first pass, the founder checks every result, and you get the hours back. A fixed price, a written scope, and working within 5 business days of access. Automations, one-page websites and software for owner-run businesses across the United States, from $195, with money back.
 
 - Book a free 30-minute Quick Check: https://calendly.com/clinamenco
 - Email: hello@clinamenco.com (replies within one business day)
@@ -19,21 +19,21 @@ Automations, websites and software for owner-run businesses across the United St
 ## The page
 
 - [The whole page as Markdown](https://clinamenco.com/index.html.md): every section, with the prices, terms and answers to common questions
-- [The old rule](https://clinamenco.com/#three): Cheap, fast and good. The old rule said pick two.
-- [What we do](https://clinamenco.com/#whatdo): Three ways to take work off an owner’s plate
-- [The math on one chore](https://clinamenco.com/#math): Three hours a week is 150 hours a year.
-- [Pricing](https://clinamenco.com/#pricing): Four ways to work with us
+- [Hand one weekly chore to AI](https://clinamenco.com/#automations): Find your fix before you get on a call.
+- [Websites and software](https://clinamenco.com/#whatdo): When the fix is a website, or a tool of your own
 - [How it works](https://clinamenco.com/#how): Three steps, one person accountable
-- [Products](https://clinamenco.com/#products): We build our own software, too
+- [Pricing](https://clinamenco.com/#pricing): Four ways to work with us
+- [The old rule](https://clinamenco.com/#three): Cheap, fast and good. The old rule said pick two.
 - [The founder](https://clinamenco.com/#owner): The person checking your job is the founder.
 - [Who it’s for](https://clinamenco.com/#who): Owner-run businesses of 2 to 20 people
 - [The name](https://clinamenco.com/#name): Why Clinamen
 - [Your data](https://clinamenco.com/#data): How we handle your data
 - [Questions](https://clinamenco.com/#faq): What owners ask before they book
-- [Start with a free Quick Check.](https://clinamenco.com/#book)
+- [Name the chore. Get a fixed price in writing.](https://clinamenco.com/#book)
 
 ## Products
 
+- [We build our own software, too](https://clinamenco.com/products/index.html.md): The software CLI ’n’ Amen co. builds itself, with the same agents and checks as a client’s job: Irie, What’s that muscle?, the Charters Graph, Canopy, a social media tool and Mycylic.
 - [Irie](https://clinamenco.com/products/irie/index.html.md): Irie is the free, open-source app our AI agents run in: coding agents from any supplier, on any model, side by side in one calm view, each in its own git worktree. Version 1.0 for Mac and Linux.
 - [What’s that muscle?](https://clinamenco.com/products/whats-that-muscle/index.html.md): What’s that muscle?, a live prototype: point at the body or type “lats” and it names the muscle, then walk anatomy as a graph and in 3D. Client handouts for physios and trainers. For learning, not diagnosis.
 - [The Charters Graph](https://clinamenco.com/products/charters/index.html.md): The Charters Graph: 38 texts of rights, from Magna Carta to the Disabilities Convention, as a map to explore. Pick a right and see every text that names it, in its own words. Free and open source.

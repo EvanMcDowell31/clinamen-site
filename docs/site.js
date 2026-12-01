@@ -1,8 +1,8 @@
 // Screenshot modes (?still stops the motion, ?og draws the share card, ?icon the app icon,
 // ?theme=light or dark), the hero's pause button, the light and dark switch in the header,
-// the small calculator in "The math on one chore", where a visitor came from, for the booking
-// link, and, at the end, tools for AI agents in the browser (WebMCP). The page works without
-// any of it.
+// "Find your fix" (the chore picked and the small calculator), where a visitor came from, for
+// the booking link, and, at the end, tools for AI agents in the browser (WebMCP). The page works
+// without any of it.
 (() => {
   const q = new URLSearchParams(location.search);
   const root = document.documentElement;
@@ -59,6 +59,21 @@
   const out = document.getElementById("math-out");
   const form = document.getElementById("calc");
   if (!hours || !rate || !out || !form) return;
+
+  // Find your fix: the chore picked shows its fix and hides the other five, and goes with the
+  // booking link (see "Where a visitor came from", below). Without this, all six show.
+  const chores = [...form.querySelectorAll('input[name="chore"]')];
+  const panels = [...document.querySelectorAll(".fix-panel")];
+  const bookFix = document.querySelector("[data-fix-book]");
+  const picked = () => (chores.find((c) => c.checked) || chores[0] || {}).value || "";
+  const fix = () => panels.find((p) => p.dataset.chore === picked());
+  const show = () => {
+    for (const p of panels) p.hidden = p.dataset.chore !== picked();
+    if (bookFix) bookFix.dataset.chore = picked();
+  };
+  for (const c of chores) c.addEventListener("change", show);
+  if (chores.length && panels.length) show();
+
   const money = (n) => "$" + Math.round(n).toLocaleString("en-US");
   const weeks = (price, perWeek) => {
     const w = Math.ceil(price / perWeek);
@@ -85,8 +100,10 @@
   form.addEventListener("submit", (e) => {
     e.preventDefault();
     update();
-    // An AI agent in the browser can fill and send this form as a tool (WebMCP); it gets the answer back.
-    if (e.agentInvoked && typeof e.respondWith === "function") e.respondWith(Promise.resolve(out.textContent));
+    // An AI agent in the browser can fill and send this form as a tool (WebMCP); it gets the answer back,
+    // with the fix for the chore it picked.
+    const name = fix() ? fix().querySelector("h3").textContent + ": " + fix().querySelector("p").textContent + " " : "";
+    if (e.agentInvoked && typeof e.respondWith === "function") e.respondWith(Promise.resolve(name + out.textContent));
   });
 })();
 
@@ -136,6 +153,8 @@
     u.searchParams.set("utm_source", from.source);
     u.searchParams.set("utm_medium", from.medium);
     u.searchParams.set("utm_campaign", from.campaign);
+    // The button under "Your fix" also says which chore was picked, so the booking names it.
+    if (a.dataset.chore) u.searchParams.set("utm_content", clean(a.dataset.chore));
     a.href = u.href;
   };
   // Before the link is followed, however it is: a tap, a long press, a middle click or the keyboard.

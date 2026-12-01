@@ -26,6 +26,8 @@ function extract() {
   const tidy = (s) => (s || "").replace(/[ \t ]+/g, " ").replace(/ *\n */g, "\n").replace(/ +([,.;:!?])/g, "$1").trim();
   const brandText = (el) => [...el.children].map((e) => e.textContent.trim()).filter(Boolean).join(" ");
   $$("details").forEach((d) => { d.open = true; });
+  // "Find your fix" shows the fix for the chore picked and hides the other five: all six are the page's words.
+  $$(".fix-panel").forEach((p) => { p.hidden = false; });
 
   // Inline content to Markdown: links, bold, italics, strikes, code; flex and grid rows joined with " · ".
   function inline(node) {
@@ -177,13 +179,30 @@ function extract() {
       if (out.length === before) { const x = text(c); if (x) out.push(x); }
     }
   }
+  // A form in the page's own order: a set of choices is its question and every choice on one line,
+  // fields that follow one another are one list with their values, and headings and text are as elsewhere.
   function form(f) {
-    const rows = $$("label", f).map((l) => {
-      const i = $("input", l) || (l.htmlFor && document.getElementById(l.htmlFor));
-      return `- ${text(l)}: ${i ? i.value : ""}`;
-    });
-    if (rows.length) out.push(rows.join("\n"));
-    for (const p of $$("p, output", f)) { const x = text(p); if (x) out.push(x); }
+    let rows = [];
+    const flush = () => { if (rows.length) out.push(rows.join("\n")); rows = []; };
+    const part = (el) => {
+      for (const c of el.children) {
+        if (!shown(c)) continue;
+        const t = c.tagName.toUpperCase();
+        if (t === "LABEL") {
+          const i = $("input", c) || (c.htmlFor && document.getElementById(c.htmlFor));
+          rows.push(`- ${text(c)}: ${i ? i.value : ""}`);
+          continue;
+        }
+        flush();
+        if (t === "FIELDSET") out.push(`**${text($("legend", c))}** ${$$("label", c).map(text).filter(Boolean).join(" · ")}`);
+        else if (/^H[1-6]$/.test(t)) out.push("#".repeat(+t[1]) + " " + text(c));
+        else if (t === "P" || t === "OUTPUT") { const x = text(c); if (x) out.push(x); }
+        else if (t === "A") { const x = text(c), h = c.getAttribute("href") || ""; if (x && h) out.push(`[${x}](${abs(h)})`); }
+        else if (t !== "SVG") part(c);
+      }
+      flush();
+    };
+    part(f);
   }
 
   walk($("main"));
