@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<title>Cards for social posts</title>
+<!-- The cards for Instagram and other feeds, 1080 by 1350, in the site's own type and colours.
+     tools/social.mjs draws each .sc into social/<its id>.png. Every line is one the site says;
+     a card that names a price is listed in the README under "Prices and terms". Their class names
+     start with sc, since the site's stylesheet has its own .venn, .phone, .foot and section rules. -->
+<link rel="stylesheet" href="../docs/style.css">
+<style>
+  html, body { margin: 0; background: #cfc8ba; }
+  .sc { width: 1080px; height: 1350px; box-sizing: border-box; padding: 104px 88px 76px; margin: 0 0 40px; background: var(--paper); color: var(--ink); display: flex; flex-direction: column; overflow: hidden; position: relative; }
+  .sc .kicker { font-size: 27px; letter-spacing: .14em; margin: 0 0 40px; display: flex; align-items: center; gap: 18px; }
+  .sc .kicker::before { content: ""; width: 22px; height: 22px; border-radius: 50%; background: var(--amber); flex: none; }
+  .sc h1 { font-size: 106px; line-height: 1.02; letter-spacing: -.022em; margin: 0 0 44px; max-width: none; text-wrap: balance; }
+  .sc h1.sc-long { font-size: 88px; }
+  .sc .sc-sub { font-family: var(--sans); font-size: 42px; line-height: 1.36; margin: 0; max-width: 20em; text-wrap: pretty; }
+  .sc .sc-sub + .sc-sub { margin-top: 22px; }
+  .sc .sc-quiet { color: var(--muted); }
+  .sc s { color: var(--muted); text-decoration-thickness: 3px; }
+  .sc .sc-sum { margin: 52px 0 0; padding: 34px 38px; background: var(--card); border: 2px solid var(--line); border-radius: 22px; font-family: var(--mono); font-size: 34px; line-height: 1.7; box-shadow: var(--shadow); }
+  .sc .sc-sum b { color: var(--accent); font-weight: 700; }
+  .sc ul { list-style: none; margin: 8px 0 0; padding: 0; font-family: var(--sans); font-size: 43px; line-height: 1.25; }
+  .sc li { padding: 23px 0; border-top: 2px solid var(--line); display: flex; gap: 26px; align-items: baseline; }
+  .sc li:last-child { border-bottom: 2px solid var(--line); }
+  .sc li span { font-family: var(--mono); font-size: 27px; font-weight: 700; color: var(--amber-text); flex: none; }
+  .sc .sc-venn { display: block; flex: none; width: 660px; height: 627px; margin: 4px auto 0; }
+  .sc .sc-swerve { position: absolute; right: 96px; bottom: 204px; width: 340px; height: auto; }
+  .sc .sc-amount { font-family: var(--serif); font-weight: 500; font-size: 300px; line-height: .9; letter-spacing: -.03em; margin: 0 0 40px; color: var(--accent); }
+  .sc .sc-phone { position: absolute; right: 88px; bottom: 222px; width: 296px; height: auto; border-radius: 32px; border: 3px solid var(--ink); box-shadow: 0 30px 60px -30px rgba(28, 26, 23, .45); }
+  .sc.sc-with-phone h1, .sc.sc-with-phone .sc-sub { max-width: 560px; }
+  .sc .sc-foot { margin-top: auto; padding-top: 34px; border-top: 2px solid var(--line); display: flex; justify-content: space-between; align-items: baseline; }
+  .sc .brand { font-size: 54px; }
+  .sc .sc-where { font-family: var(--mono); font-size: 28px; color: var(--muted); }
+</style>
+</head>
+<body>
+
+<div class="sc" id="ig-1-one-chore">
+  <p class="kicker">Tiny swerves, huge impact</p>
+  <h1>AI for your business, one chore at a time.</h1>
+  <p class="sc-sub">A fixed price. A written scope. Money back.</p>
+  <p class="sc-sub sc-quiet">AI agents do the first pass. The founder checks every result before you see it.</p>
+  <img class="sc-swerve" src="../docs/img/clinamen-swerve-diagram.webp" alt="">
+  <div class="sc-foot"><span class="brand"><span class="b-cli">CLI</span><span class="b-n">’n’</span><span class="b-amen">Amen</span><span class="b-co">co.</span></span><span class="sc-where">clinamenco.com</span></div>
+</div>
+
+<div class="sc" id="ig-2-the-math">
+  <p class="kicker">The math on one chore</p>
+  <h1>Three hours a week is 150 hours a year.</h1>
+  <p class="sc-sub">At $40 an hour, that is $6,000 of your time.</p>
+  <p class="sc-sum">3 hours × 50 weeks = <b>150 hours</b><br>150 hours × $40 = <b>$6,000</b></p>
+  <p class="sc-sub sc-quiet" style="margin-top: 52px">One Fix at $195 pays back in about 2&nbsp;weeks.</p>
+  <div class="sc-foot"><span class="brand"><span class="b-cli">CLI</span><span class="b-n">’n’</span><span class="b-amen">Amen</span><span class="b-co">co.</span></span><span class="sc-where">clinamenco.com</span></div>
+</div>
+
+<div class="sc" id="ig-3-pick-three">
+  <p class="kicker">The old rule</p>
+  <h1>Cheap, fast and good.</h1>
+  <p class="sc-sub"><s>Pick two.</s> Pick three.</p>
+  <img class="sc-venn" src="../docs/img/cheap-fast-good-venn-diagram-pick-three.webp" alt="">
+  <div class="sc-foot"><span class="brand"><span class="b-cli">CLI</span><span class="b-n">’n’</span><span class="b-amen">Amen</span><span class="b-co">co.</span></span><span class="sc-where">clinamenco.com</span></div>
+</div>
+
+<div class="sc" id="ig-4-six-fixes">
+  <p class="kicker">Automations</p>
+  <h1 class="sc-long">Six chores AI can take off your plate.</h1>
+  <ul>
+    <li><span>01</span>A text back to every missed call</li>
+    <li><span>02</span>Quote drafts from a web form</li>
+    <li><span>03</span>Inbox sorting with draft replies</li>
+    <li><span>04</span>Appointment reminders</li>
+    <li><span>05</span>A website assistant</li>
+    <li><span>06</span>A thank-you after each job</li>
+  </ul>
+  <div class="sc-foot"><span class="brand"><span class="b-cli">CLI</span><span class="b-n">’n’</span><span class="b-amen">Amen</span><span class="b-co">co.</span></span><span class="sc-where">clinamenco.com</span></div>
+</div>
+
+<div class="sc sc-with-phone" id="ig-5-one-page-site">
+  <p class="kicker">Websites</p>
+  <h1 class="sc-long">One page. Your own domain. No monthly fee.</h1>
+  <p class="sc-sub">Live within 5 business days.</p>
+  <p class="sc-sub sc-quiet">You own the domain and every file.</p>
+  <img class="sc-phone" src="../docs/img/small-business-website-on-a-phone.webp" alt="">
+  <div class="sc-foot"><span class="brand"><span class="b-cli">CLI</span><span class="b-n">’n’</span><span class="b-amen">Amen</span><span class="b-co">co.</span></span><span class="sc-where">clinamenco.com</span></div>
+</div>
+
+<div class="sc" id="ig-6-founding-price">
+  <p class="kicker">Founding price</p>
+  <p class="sc-amount">$195</p>
+  <h1 class="sc-long">One fix, or a one&#8209;page website.</h1>
+  <p class="sc-sub">For our first 10 paying clients, or until 31&nbsp;January&nbsp;2027.</p>
+  <p class="sc-sub sc-quiet">Standard price $390. Money back if a fix doesn’t do what its one-page scope says.</p>
+  <div class="sc-foot"><span class="brand"><span class="b-cli">CLI</span><span class="b-n">’n’</span><span class="b-amen">Amen</span><span class="b-co">co.</span></span><span class="sc-where">clinamenco.com</span></div>
+</div>
+
+</body>
+</html>
