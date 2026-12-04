@@ -331,7 +331,7 @@ Built with [Irie](https://irie-people.github.io/irie/), the founder’s open-sou
 
 # The Lab: software we build ourselves
 
-> The software CLI ’n’ Amen co. builds itself, with the same agents and checks as a client’s job: Irie, What’s that muscle?, the Charters Graph, Canopy, a social media tool and Mycylic.
+> The software CLI ’n’ Amen co. builds itself, with the same agents and checks as a client’s job: Irie, What’s that muscle?, the Charters Graph, Canopy, a social media tool and Mycylic, plus maps of public records made with Irie.
 
 - Page: https://clinamenco.com/products/
 - Book a free Quick Check: https://calendly.com/clinamenco
@@ -348,6 +348,12 @@ With the same agents and the same checks as your job. Two are out and free, one 
 - **Canopy.** In development One checkout on a vendor’s phone for every way a customer pays, and one ledger at closing. For market stalls and food trucks. [More about Canopy](https://clinamenco.com/products/canopy/)
 - **A social media tool.** In early development Plan, draft and post to every channel from one place, and nothing goes out until you say yes. [More about the social media tool](https://clinamenco.com/products/social/)
 - **Mycylic.** In development Graphs you make, walk through and see, with every version on a blockchain. First up: who holds a token, and where it moves. [More about Mycylic](https://clinamenco.com/products/mycylic/)
+
+## Made with Irie: Maps of public records, free to explore
+
+Like the Charters Graph, each is one free page that runs in your browser, loads nothing from elsewhere and names the source of every figure. American Pie’s Education slice is also a site of its own: [Common Schools](https://irie-people.github.io/common-schools/), America’s public schools as pies.
+
+- **American Pie.** Live · free · open source America in twelve slices, as pies that open into smaller ones: its government, race, culture, drugs, history, war, politics, schools and morals. [Open American Pie](https://irie-people.github.io/american-pie/)
 
 ## Have a chore of your own?
 

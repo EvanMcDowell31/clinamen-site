@@ -33,7 +33,7 @@ Name the chore that eats your week. AI does the first pass, the founder checks e
 
 ## Products
 
-- [We build our own software, too](https://clinamenco.com/products/index.html.md): The software CLI ’n’ Amen co. builds itself, with the same agents and checks as a client’s job: Irie, What’s that muscle?, the Charters Graph, Canopy, a social media tool and Mycylic.
+- [We build our own software, too](https://clinamenco.com/products/index.html.md): The software CLI ’n’ Amen co. builds itself, with the same agents and checks as a client’s job: Irie, What’s that muscle?, the Charters Graph, Canopy, a social media tool and Mycylic, plus maps of public records made with Irie.
 - [Irie](https://clinamenco.com/products/irie/index.html.md): Irie is the free, open-source app our AI agents run in: coding agents from any supplier, on any model, side by side in one calm view, each in its own git worktree. For Mac, Linux and Windows.
 - [What’s that muscle?](https://clinamenco.com/products/whats-that-muscle/index.html.md): What’s that muscle?, a live prototype: point at the body or type “lats” and it names the muscle, then walk anatomy as a graph and in 3D. Client handouts for physios and trainers. For learning, not diagnosis.
 - [The Charters Graph](https://clinamenco.com/products/charters/index.html.md): The Charters Graph: 38 texts of rights, from Magna Carta to the Disabilities Convention, as a map to explore. Pick a right and see every text that names it, in its own words. Free and open source.
