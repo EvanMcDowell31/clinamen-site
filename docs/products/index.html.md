@@ -23,6 +23,7 @@ With the same agents and the same checks as your job. Two are out and free, one 
 Like the Charters Graph, each is one free page that runs in your browser, loads nothing from elsewhere and names the source of every figure. American Pie’s Education slice is also a site of its own: [Common Schools](https://irie-people.github.io/common-schools/), America’s public schools as pies.
 
 - **American Pie.** Live · free · open source America in twelve slices, as pies that open into smaller ones: its government, race, culture, drugs, history, war, politics, schools and morals. [Open American Pie](https://irie-people.github.io/american-pie/)
+- **Markets.** Live · free · open source The markets the largest US companies hold, and the boards behind them: who sits where, and which boardrooms touch which markets. Data from LittleSis, Wikidata, Wikipedia and the SEC. [Open Markets](https://irie-people.github.io/markets/)
 
 ## Have a chore of your own?
 
