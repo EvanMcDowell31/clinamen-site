@@ -109,7 +109,7 @@ Base itself, the main network. Encrypted vaults for private graphs, shared betwe
 
 ## More from CLI ’n’ Amen co.
 
-- **Irie.** Open source · version 1.0 The app our agents run in: every AI coding agent you have, side by side in one calm view. Free, for Mac and Linux. [More about Irie](https://clinamenco.com/products/irie/)
+- **Irie.** Open source · out now The app our agents run in: every AI coding agent you have, side by side in one calm view. Free, for Mac, Linux and Windows. [More about Irie](https://clinamenco.com/products/irie/)
 - **Canopy.** In development One checkout on a vendor’s phone for every way a customer pays, and one ledger at closing. For market stalls and food trucks. [More about Canopy](https://clinamenco.com/products/canopy/)
 - **A social media tool.** In early development Plan, draft and post to every channel from one place, and nothing goes out until you say yes. [More about the social media tool](https://clinamenco.com/products/social/)
 

@@ -82,7 +82,7 @@ Canopy’s own Tap to Pay on iPhone, card readers over Bluetooth, digital market
 
 ## More from CLI ’n’ Amen co.
 
-- **Irie.** Open source · version 1.0 The app our agents run in: every AI coding agent you have, side by side in one calm view. Free, for Mac and Linux. [More about Irie](https://clinamenco.com/products/irie/)
+- **Irie.** Open source · out now The app our agents run in: every AI coding agent you have, side by side in one calm view. Free, for Mac, Linux and Windows. [More about Irie](https://clinamenco.com/products/irie/)
 - **A social media tool.** In early development Plan, draft and post to every channel from one place, and nothing goes out until you say yes. [More about the social media tool](https://clinamenco.com/products/social/)
 
 ## Want Canopy at your market?

@@ -51,7 +51,7 @@ Tell us what you post, where and how often. [Write to us](mailto:hello@clinamenc
 
 ## More from CLI ’n’ Amen co.
 
-- **Irie.** Open source · version 1.0 The app our agents run in: every AI coding agent you have, side by side in one calm view. Free, for Mac and Linux. [More about Irie](https://clinamenco.com/products/irie/)
+- **Irie.** Open source · out now The app our agents run in: every AI coding agent you have, side by side in one calm view. Free, for Mac, Linux and Windows. [More about Irie](https://clinamenco.com/products/irie/)
 - **Canopy.** In development One checkout on a vendor’s phone for every way a customer pays, and one ledger at closing. For market stalls and food trucks. [More about Canopy](https://clinamenco.com/products/canopy/)
 
 ## Want to hear when it’s ready?

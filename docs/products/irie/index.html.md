@@ -1,13 +1,13 @@
 # Irie: every AI coding agent, side by side
 
-> Irie is the free, open-source app our AI agents run in: coding agents from any supplier, on any model, side by side in one calm view, each in its own git worktree. Version 1.0 for Mac and Linux.
+> Irie is the free, open-source app our AI agents run in: coding agents from any supplier, on any model, side by side in one calm view, each in its own git worktree. For Mac, Linux and Windows.
 
 - Page: https://clinamenco.com/products/irie/
 - Book a free Quick Check: https://calendly.com/clinamenco
 - Email: hello@clinamenco.com
-- Updated: 2026-11-10
+- Updated: 2026-12-04
 
-Open source · free · version 1.0
+Open source · free · out now
 
 ## Irie
 
@@ -19,7 +19,7 @@ Irie runs coding agents from any supplier, on any model, in the cloud or on your
 
 [See the code on GitHub](https://github.com/irie-people/irie)
 
-Free under the Apache-2.0 license. For Mac and Linux. No account, no server, no telemetry.
+Free under the Apache-2.0 license. For Mac, Linux and Windows. No account, no server, no telemetry.
 
 ![Irie’s Mac app. A sidebar lists three agents by project: two working, and one marked red because it asks which color the signup button should be. Its terminal fills the right side, showing the question.](https://clinamenco.com/img/irie-ai-coding-agents-mac-app.webp)
 
@@ -51,19 +51,19 @@ Whether you run one agent or a dozen, on Claude or on a model on your own laptop
 
 ## Get started: One line to install
 
-Paste it into a terminal on a Mac or Linux. It downloads the latest release, checks it, and installs `irie`, and Irie.app on a Mac. Then `irie setup` checks what else Irie needs and asks before it installs anything.
+Paste it into a terminal on a Mac or Linux. It downloads the latest release, checks it, and installs `irie`, and Irie.app on a Mac. Then `irie setup` checks what else Irie needs and asks before it installs anything. On Windows, one line in PowerShell sets it up, and Irie runs inside WSL 2, Windows’ own Linux, with a window of its own.
 
-[Install guide](https://irie-people.github.io/irie/install.html) · · [Your first session](https://irie-people.github.io/irie/first-session.html) · · [What Irie is, part by part](https://irie-people.github.io/irie/what-irie-is.html) · · [Roadmap](https://irie-people.github.io/irie/roadmap.html)
+[Install guide](https://irie-people.github.io/irie/install.html) · · [Irie on Windows](https://github.com/irie-people/irie/blob/main/docs/WINDOWS.md) · · [Your first session](https://irie-people.github.io/irie/first-session.html) · · [What Irie is, part by part](https://irie-people.github.io/irie/what-irie-is.html) · · [Roadmap](https://irie-people.github.io/irie/roadmap.html)
 
 ```
 curl -fsSL https://irie-people.github.io/irie/install.sh | sh
 ```
 
-## Where it stands: Version 1.0, and our daily driver
+## Where it stands: Out now, and our daily driver
 
-### Out now
+### Releases
 
-Version 1.0, released on 9 November 2026: the `irie` program for Mac and Linux, and Irie.app for Mac.
+Version 1.0 came out on 9 November 2026, and version 1.12 on 3 December: the `irie` program for Mac, Linux and Windows, Irie.app on a Mac, and Irie for Windows. [Every release](https://github.com/irie-people/irie/releases) is on GitHub.
 
 ### How we use it
 
@@ -92,6 +92,6 @@ Products: [Irie](https://clinamenco.com/products/irie/) · [What’s that muscle
 
 Clinamen · United States · [hello@clinamenco.com](mailto:hello@clinamenco.com) · [Book a Quick Check](https://calendly.com/clinamenco)
 
-For AI assistants: [llms.txt](https://clinamenco.com/llms.txt) and [this page as Markdown](https://clinamenco.com/products/irie/index.html.md). Updated 10 November 2026.
+For AI assistants: [llms.txt](https://clinamenco.com/llms.txt) and [this page as Markdown](https://clinamenco.com/products/irie/index.html.md). Updated 4 December 2026.
 
 The screenshot of Irie is from the Irie project, under Apache-2.0. © 2026 Clinamen.

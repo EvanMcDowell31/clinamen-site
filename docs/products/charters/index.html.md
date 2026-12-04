@@ -94,7 +94,7 @@ The words, spelling, capitals and punctuation are kept as the source has them, s
 
 ## More from CLI ’n’ Amen co.
 
-- **Irie.** Open source · version 1.0 The app our agents run in: every AI coding agent you have, side by side in one calm view. Free, for Mac and Linux. [More about Irie](https://clinamenco.com/products/irie/)
+- **Irie.** Open source · out now The app our agents run in: every AI coding agent you have, side by side in one calm view. Free, for Mac, Linux and Windows. [More about Irie](https://clinamenco.com/products/irie/)
 - **What’s that muscle?** Live prototype Point at the body and it names the muscle. Then walk anatomy as a graph and in 3D, and hand a client their exercises. [More about What’s that muscle?](https://clinamenco.com/products/whats-that-muscle/)
 - **Canopy.** In development One checkout on a vendor’s phone for every way a customer pays, and one ledger at closing. For market stalls and food trucks. [More about Canopy](https://clinamenco.com/products/canopy/)
 

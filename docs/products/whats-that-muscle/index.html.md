@@ -102,7 +102,7 @@ Every fact links back to where it came from, so you can check it there.
 
 ## More from CLI ’n’ Amen co.
 
-- **Irie.** Open source · version 1.0 The app our agents run in: every AI coding agent you have, side by side in one calm view. Free, for Mac and Linux. [More about Irie](https://clinamenco.com/products/irie/)
+- **Irie.** Open source · out now The app our agents run in: every AI coding agent you have, side by side in one calm view. Free, for Mac, Linux and Windows. [More about Irie](https://clinamenco.com/products/irie/)
 - **Canopy.** In development One checkout on a vendor’s phone for every way a customer pays, and one ledger at closing. For market stalls and food trucks. [More about Canopy](https://clinamenco.com/products/canopy/)
 - **Mycylic.** In development Graphs you make, walk through and see, with every version on a blockchain. First up: who holds a token, and where it moves. [More about Mycylic](https://clinamenco.com/products/mycylic/)
 
